@@ -1,6 +1,6 @@
 ## Overview
 
-Python project for cleaning multiple CSV files.
+A professional portfolio project demonstrating automated batch CSV cleaning and reporting using Python.
 It reads all CSV files from an input folder, cleans each one, and saves the cleaned version separately.
 For each file, it also creates a report showing how many rows were cleaned and missing values handled.
 
@@ -26,22 +26,12 @@ input/          # put your raw CSV files here
 output/         # cleaned CSV files will be saved here
 reports/        # TXT reports will be saved here
 src/
-  ├─ main.py        # orchestrates the workflow
-  ├─ loader.py      # loads a single CSV
-  ├─ file_loader.py # handles multiple CSVs safely
-  ├─ cleaner.py     # cleans a dataframe
-  └─ reporter.py    # creates and saves reports
+  |-- main.py        # orchestrates the workflow
+  |-- loader.py      # loads a single CSV
+  |-- file_loader.py # handles multiple CSVs safely
+  |-- cleaner.py     # cleans a dataframe
+  |-- reporter.py    # creates and saves reports
 ```
-
-
-
-## How to run
-
-1. Make sure Python and pandas are installed
-2. Clone or download the repository
-3. Put your CSV files into the `input` folder
-4. Run `main.py`
-5. Check `output` for cleaned files and `reports` for the TXT reports
 
 
 
@@ -51,4 +41,11 @@ src/
 * Each CSV file gets its own cleaned version and report
 * Designed to be simple, modular, and easy to extend
 
-Last updated: February 2026
+Last updated: December 2026
+
+
+## Copyright and usage
+
+This project is published solely for professional portfolio and demonstration purposes. It is not an open-source project.
+
+Copyright (c) 2026 Ola Jamous (GitHub: @jamous-max). All rights reserved. See [LICENSE](LICENSE).
